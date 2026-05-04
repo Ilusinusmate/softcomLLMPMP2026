@@ -1,0 +1,19 @@
+[project]
+name = "softcomLLMPMP2026"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "python-dotenv>=1.0.0",
+    "openai>=2.32.0",
+    "pandas>=2.0.0",
+    "pandas-stubs>=2.0.0",
+    "matplotlib>=3.10.9",
+    "seaborn>=0.13.2",
+    "numpy>=2.4.4",
+    "jupyter>=1.1.1",
+]
+
+[tool.uv]
+environments = ["sys_platform == 'linux'"]

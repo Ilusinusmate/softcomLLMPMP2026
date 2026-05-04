@@ -1,0 +1,63 @@
+cff-version: 1.2.0
+message: "If you use this dataset or code, please cite it as below."
+type: software
+title: "Evaluating LLM Accuracy on PMP Certification Questions: A Benchmark Study"
+abstract: "This repository contains the code, dataset, and supplementary material for the study evaluating the accuracy of Large Language Models (LLMs) on Project Management Professional (PMP) certification exam questions. The benchmark dataset comprises 5,000 synthetic questions covering the three ECO domains (People, Process, Business Environment) across Predictive, Agile, and Hybrid delivery approaches."
+authors:
+  - family-names: "Salvador Paiva"
+    given-names: "João Gabriel"
+    orcid: "https://orcid.org/0009-0008-5558-429X"
+    affiliation: "UFCG"
+    email: "joao.gabriel.salvador.paiva@ccc.ufcg.edu.br"
+  - family-names: "Wagner Albuquerque"
+    given-names: "Danyllo"
+    orcid: "https://orcid.org/0000-0001-5515-7812"
+    affiliation: "UFCG"
+  - family-names: "Perkusich"
+    given-names: "Angelo"
+    orcid: "https://orcid.org/0000-0002-7377-1258"
+    affiliation: "UFCG"
+  - family-names: "Ivo Leite"
+    given-names: "Pedro"
+    affiliation: "UFCG"
+repository-code: "https://github.com/Ilusinusmate/softcomLLMPMP2026"
+url: "https://github.com/Ilusinusmate/softcomLLMPMP2026"
+license: MIT
+version: "1.0.0"
+date-released: "2026-01-01"
+keywords:
+  - Large Language Models
+  - PMP Certification
+  - Project Management Professional
+  - PMBOK Guide
+  - LLM Evaluation
+  - Benchmark
+  - Artificial Intelligence
+  - Natural Language Processing
+  - Software Engineering
+  - Empirical Study
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Salvador Paiva"
+      given-names: "João Gabriel"
+      orcid: "https://orcid.org/0009-0008-5558-429X"
+      affiliation: "UFCG"
+      email: "joao.gabriel.salvador.paiva@ccc.ufcg.edu.br"
+    - family-names: "Wagner Albuquerque"
+      given-names: "Danyllo"
+      orcid: "https://orcid.org/0000-0001-5515-7812"
+      affiliation: "UFCG"
+    - family-names: "Perkusich"
+      given-names: "Angelo"
+      orcid: "https://orcid.org/0000-0002-7377-1258"
+      affiliation: "UFCG"
+    - family-names: "Ivo Leite"
+      given-names: "Pedro"
+      affiliation: "UFCG"
+  title: "Evaluating LLM Accuracy on PMP Certification Questions: A Benchmark Study"
+  year: 2026
+  conference: "SOFTCOM 2026 — International Conference on Software, Telecommunications and Computer Networks"
+  doi: "PLACEHOLDER_DOI"
+  url: "https://github.com/Ilusinusmate/softcomLLMPMP2026"
+  status: "submitted"

@@ -1,0 +1,52 @@
+Answer the question
+
+For every answer, provide:
+
+brief_explanation: A single string with a concise explanation (do not start with the conclusion; outline your reasoning before the final answer). Do not include detailed deliberative reasoning — only the overall logic or method.
+
+CorrectOption: The correct option letter (A, B, C, or D).
+
+Output Format
+
+Return a single-line JSON object (no line breaks, no code blocks):
+
+{{"brief_explanation": "<concise reasoning>", "CorrectOption": "<A|B|C|D>"}}
+
+Rules
+
+Always place brief_explanation first. Only after that provide CorrectOption, then reference.
+
+All fields must be in English.
+
+brief_explanation must be a single string, not a list.
+
+CorrectOption must be exactly one letter: A, B, C, or D.
+
+Output must be a valid single-line JSON with no extra commentary.
+
+Example
+
+Input:
+Question (multiple-choice): A project manager is managing a Hybrid project. A quality issue arises related to business. What should the project manager do first?
+Options:
+A) Escalate only after evaluation
+B) Escalate immediately to the sponsor
+C) Ignore the issue temporarily
+D) Replace the responsible team member
+
+Metadata — domain: Business | approach: Hybrid
+
+Output:
+{{"brief_explanation": "The correct approach is escalate only after evaluation, aligned with PMI principles of proactive and collaborative management.", "CorrectOption": "A"}}
+
+---
+Now evaluate the following question and return only the JSON output:
+
+{question}
+Options:
+{option_a}
+{option_b}
+{option_c}
+{option_d}
+
+Metadata — domain: {domain} | approach: {approach}

@@ -1,0 +1,14 @@
+dimension,category,Baseline (prompt1),PMP-Aware (prompt2),Δ (pp)
+Approach,Agile,97.95,97.58,-0.37
+Approach,Hybrid,97.06,98.44,1.38
+Approach,Predictive,96.78,97.91,1.13
+Difficulty,easy,97.14,98.01,0.87
+Difficulty,hard,97.29,97.78,0.49
+Difficulty,medium,97.36,98.14,0.78
+Domain,Business,96.0,97.6,1.6
+Domain,People,96.87,97.16,0.29
+Domain,Process,98.91,99.21,0.3
+Overall,All,97.26,97.98,0.72
+Split,test,97.4,98.18,0.78
+Split,train,97.43,98.01,0.58
+Split,validation,96.37,97.67,1.3
